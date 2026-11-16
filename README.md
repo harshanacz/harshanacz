@@ -4,7 +4,7 @@
 </a> <br><br>
 [Website ↗](https://harshanacz.com/) •
 [My Blog (2021 - present) ↗](https://standwithflutter.blogspot.com/) •
-[YouTube ↗](https://www.youtube.com/@kharshanacz) <br><br>
+[YouTube ↗](https://www.youtube.com/@kharshanacz/videos) <br><br>
 
 ### Featured:
 
